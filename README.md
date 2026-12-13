@@ -1,35 +1,43 @@
-# NEXTA — Modern Technology
+<div align="center">
 
-The official landing page for **NEXTA**, a personal technology brand offering modern websites, applications, automation tools, and technical support.
+# NEXTA
 
-**Live site:** https://mohamed-mma.github.io/Nexta/
+**MODERN TECHNOLOGY FOR REAL PROJECTS**
 
-## Features
+[![VISIT SITE](https://img.shields.io/badge/VISIT-SITE-C0FF72?style=for-the-badge&labelColor=111111)](https://mohamed-mma.github.io/Nexta/) [![ARABIC RTL](https://img.shields.io/badge/ARABIC-RTL-FF8FB1?style=for-the-badge&labelColor=111111)](#)
 
-- RTL Arabic interface
-- Services and company overview sections
-- Responsive desktop and mobile layout
-- Animated brand elements and service marquee
-- Direct email contact form
-- Facebook and email integration
-- Lightweight static implementation
+</div>
 
-## Services
+<table>
+<tr><td width="55%" valign="top">
 
-- Websites and landing pages
+## 🚀 SERVICES
+
+- Website design and development
 - Mobile applications
 - Business systems and automation
 - Technical support and maintenance
 
-## Tech Stack
+</td><td width="45%" valign="top">
 
-- HTML5
-- CSS3
-- JavaScript
-- Google Fonts
-- GitHub Pages
+## 🧰 STACK
 
-## Run Locally
+```text
+HTML5
+CSS3
+JAVASCRIPT
+GOOGLE FONTS
+GITHUB PAGES
+```
+
+</td></tr>
+</table>
+
+## ABOUT
+
+NEXTA is led by Mohamed Mahmoud and builds simple, modern digital solutions from the first idea to a working product.
+
+## RUN LOCALLY
 
 ```bash
 git clone https://github.com/mohamed-Mma/Nexta.git
@@ -39,17 +47,8 @@ python -m http.server 8080
 
 Open `http://localhost:8080`.
 
-## Project Structure
+<div align="center">
 
-```text
-Nexta/
-├── assets/
-├── index.html
-├── script.js
-├── style.css
-└── README.md
-```
+**[Mohamed Mahmoud](https://github.com/mohamed-Mma) · NEXTA**
 
-## Author
-
-NEXTA is led by [Mohamed Mahmoud](https://github.com/mohamed-Mma).
+</div>
